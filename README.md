@@ -74,3 +74,7 @@ node tools/backup-user-db.mjs
 ```
 
 이 명령어를 실행하면 WAL(Write-Ahead Logging) 내용을 포함한 일관된 상태의 SQLite 스냅샷이 `local-data/backups/` 디렉토리에 생성됩니다(해당 디렉토리는 Git 추적에서 제외되어 있습니다). 라이브 상태인 `.sqlite` 파일만 단독으로 백업하지 마십시오(WAL 파일이 반드시 함께 포함되어야 합니다). 계정 데이터베이스 및 백업 파일에는 개인 계정 정보가 포함되어 있으므로, Git 저장소에 포함하지 않도록 주의하십시오.
+
+#### Credits & Tools
+
+* Asset extraction and .1s to USD conversion powered by [KartRider Tools](https://github.com/nixliuxin/kartrider-tools) by [@nixliuxin](https://github.com/nixliuxin).
